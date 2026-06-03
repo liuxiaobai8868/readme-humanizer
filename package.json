@@ -1,0 +1,31 @@
+{
+  "name": "readme-humanizer",
+  "version": "1.0.0",
+  "description": "CLI that rewrites AI-heavy README files to sound like a real developer wrote them.",
+  "type": "commonjs",
+  "main": "humanize.js",
+  "bin": {
+    "readme-humanizer": "./humanize.js"
+  },
+  "scripts": {
+    "start": "node humanize.js",
+    "scan": "node humanize.js --scan-only",
+    "example:scan": "node humanize.js examples/ai-heavy-readme.md --scan-only"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "readme",
+    "humanizer",
+    "ai-slop",
+    "deai",
+    "markdown",
+    "cli",
+    "writing",
+    "developer-tools"
+  ],
+  "author": "liuxiaobai8868",
+  "license": "MIT",
+  "dependencies": {}
+}
